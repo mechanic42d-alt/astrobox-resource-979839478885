@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "取意传统木刻福签，飞鹤穿云，锦鲤跃浪。纸上墨字分列时分，朱红吉印点在其间，两侧寄语时时如意、日日平安。\n\n上排读小时，下排读分钟，时间随系统更新。开启息屏显示后，黑底上保留灰色时分。",
+    "icon" : "media/icon.png",
+    "id" : "979839478885",
+    "name" : "鹤鲤福签",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
